@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "autominer",
+  "version": "${version}",
+  "name": "Auto Miner",
+  "description": "Sneak-walks and mines diamond, emerald and ancient debris. Toggle with G.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.autominer.AutoMiner"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
